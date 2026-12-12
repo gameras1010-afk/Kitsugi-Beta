@@ -1,14 +1,14 @@
 {
   "_comment": "Kitsugi Eklenti Domain Listesi — GitHub Actions + AI tarafından otomatik güncellenir.",
   "_format": "eklentiAdi (küçük harf) → güncel ana URL",
-  "_updated": "2026-12-11 19:06 UTC",
+  "_updated": "2026-12-12 17:49 UTC",
   "_stats": {
-    "total": 39,
+    "total": 37,
     "added": 0,
-    "removed": 0,
+    "removed": 2,
     "changed": 0,
     "ai_assisted": 0,
-    "blocked": 181
+    "blocked": 182
   },
   "domains": {
     "animecix": "https://animecix.tv",
@@ -38,8 +38,6 @@
     "onepacetr": "https://www.onepacetr.net",
     "openanime": "https://openani.me",
     "rarfilmm": "https://rarefilmm.com",
-    "recTV": "https://a.prectv70.lol/api",
-    "rectv": "https://a.prectv70.lol",
     "selcukflix": "https://selcukflix.co",
     "sinewix": "https://ydfvfdizipanel.ru",
     "tranimaci": "https://tranimaci.com",
@@ -175,6 +173,7 @@
     "puhu",
     "pvip",
     "rarefilmm",
+    "rectv",
     "redgifs",
     "roketdizi",
     "roshytv",
