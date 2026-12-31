@@ -1,14 +1,14 @@
 {
   "_comment": "Kitsugi Eklenti Domain Listesi — GitHub Actions + AI tarafından otomatik güncellenir.",
   "_format": "eklentiAdi (küçük harf) → güncel ana URL",
-  "_updated": "2026-12-30 10:23 UTC",
+  "_updated": "2026-12-31 10:18 UTC",
   "_stats": {
     "total": 36,
     "added": 0,
     "removed": 0,
     "changed": 0,
     "ai_assisted": 0,
-    "blocked": 182
+    "blocked": 180
   },
   "domains": {
     "animecix": "https://animecix.tv",
@@ -49,7 +49,6 @@
     "yabancidizi": "https://yabancidizi.news"
   },
   "blocked": [
-    "18eu",
     "3xchina",
     "4kfilmizlesene",
     "adultdeepfakes",
@@ -90,13 +89,11 @@
     "epawg",
     "eporner",
     "erome",
-    "erothots",
     "esheaq",
     "evooli",
     "familyporn",
     "fapgoat",
     "fapix",
-    "film1k",
     "filmbip",
     "filmizleilk",
     "filmi̇zlesene",
@@ -124,6 +121,7 @@
     "horny69",
     "hotleak",
     "inatbox",
+    "internetchicks",
     "iwatchtheoffice",
     "i̇nfluencerchicks",
     "javguru",
